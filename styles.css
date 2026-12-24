@@ -62,7 +62,7 @@ nav .nav-contact { border: 1px solid var(--line); border-radius: 5px; padding: 7
 .about-section { display: grid; grid-template-columns: 270px 1fr; gap: 90px; align-items: start; }
 .about-portrait { padding-top: 4px; }
 .about-portrait img { width: 100%; border-radius: 8px; }
-.about-portrait p { font-size: .875rem; color: var(--muted); margin-top: 20px; line-height: 1.8; }
+.about-portrait figcaption { font-size: .875rem; color: var(--body); margin-top: 16px; line-height: 1.65; text-wrap: balance; }
 .about-portrait strong { font-size: 1.05rem; }
 .about-copy h2 { margin-bottom: 25px; }
 .about-copy .lead { font-size: 1.15rem; line-height: 1.65; color: var(--ink); }
@@ -207,8 +207,8 @@ summary { color: var(--accent); cursor: pointer; font-size: .9rem; font-weight: 
   .research-index a { padding-block: 12px; }
   .research-index a + a { border-left: 0; border-top: 1px solid #2a3e51; padding-left: 0; }
   .about-section { grid-template-columns: 1fr; gap: 35px; }
-  .about-portrait { display: flex; align-items: center; gap: 25px; padding: 0; }
-  .about-portrait img { width: 120px; } .about-portrait p { font-size: .8rem; margin: 0; }
+  .about-portrait { padding: 0; text-align: center; }
+  .about-portrait img { width: min(180px, 100%); margin-inline: auto; }
   .about-copy .lead { font-size: 1.08rem; }
   .leadership-strip { grid-template-columns: 1fr; } .leadership-strip > div:last-child { grid-column: auto; }
   .leadership-strip div { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }

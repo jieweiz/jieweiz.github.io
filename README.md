@@ -15,7 +15,7 @@ The downloadable CV and all CV links were removed at the owner's request. No CV 
 
 Professional content is grounded in the owner's supplied academic record and research presentations. Leadership distinguishes personal PI/co-PI roles from contributions to projects led by other investigators. Proposed developments are described as ongoing research, not completed capabilities.
 
-The portrait is the owner's UC3M profile photograph. The HERMeS Hall-thruster photograph is credited to NASA/GRC and is used as an illustration of electric propulsion, not a claim about the owner's experimental work. Original source: https://images.nasa.gov/details/GRC-2015-C-01182
+The portrait is the owner's LinkedIn profile photograph. The HERMeS Hall-thruster photograph is credited to NASA/GRC and is used as an illustration of electric propulsion, not a claim about the owner's experimental work. Original source: https://images.nasa.gov/details/GRC-2015-C-01182
 
 The supplied departmental site was used to find the Hall-thruster image, direct PhD profile links, project links and additional publication DOI links. At the owner's request, the site does not link to the departmental homepage; the owner subsequently requested a direct link to Ahilan Appar’s individual profile.
 
